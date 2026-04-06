@@ -4,9 +4,3 @@ os: linux
 files:
   - source: /
     destination: /opt/node-test-app
-
-hooks:
-  ApplicationStart:
-    - location: scripts/deploy-build.sh
-      timeout: 300
-      runas: root
